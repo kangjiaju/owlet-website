@@ -1,0 +1,348 @@
+@layer site {
+.wb {
+  container-type: inline-size;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  background: #181818;
+  color: #ededed;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+}
+.sample {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.sample button,
+.sample .wb-line {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+  justify-content: flex-start;
+}
+.sample button {
+  padding: 0.45em 0.6em;
+  border-radius: 0.55em;
+  color: inherit;
+  text-align: left;
+  line-height: 1.4;
+  font-weight: 400;
+}
+.sample button:hover,
+.sample .on {
+  background: #ffffff10;
+  color: white;
+}
+.sample button:focus-visible {
+  outline: 1px solid #ddd;
+}
+.sample svg {
+  color: inherit;
+  width: 1.1em;
+  height: 1.1em;
+  font-size: inherit;
+}
+.sample input,
+.sample textarea {
+  font: inherit;
+  color: inherit;
+  background: #191919;
+  padding: 0.8em;
+  border: 1px solid #444;
+  border-radius: 0.4em;
+  width: 100%;
+}
+.sample textarea {
+  height: 21em;
+  resize: none;
+  line-height: 1.8;
+}
+.sample .page {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  border-top: 1px solid #ffffff0d;
+  animation: panel 0.42s ease-out;
+}
+@keyframes panel {
+  from {
+    opacity: 0.25;
+  }
+}
+.sample .split {
+  display: grid;
+  grid-template-columns: 58% 42%;
+  height: 100%;
+}
+.sample .sheet {
+  padding: 1.2em;
+  background: #151515;
+  border-right: 1px solid #303030;
+  overflow: auto;
+}
+.sample .inset {
+  padding: 1.6em 2em;
+}
+.sample h2 {
+  font-size: 1.7em;
+  margin: 0.7em 0;
+  line-height: 1.24;
+  letter-spacing: -0.03em;
+}
+.sample h3 {
+  font-size: 1.35em;
+  margin: 0 0 1.2em;
+  color: inherit;
+}
+.sample p {
+  color: #ccc;
+  line-height: 1.7;
+  margin: 1.1em 0;
+}
+.sample .chip,
+.sample .pager button {
+  background: #333;
+  padding: 0.65em 1em;
+}
+.sample .chip:hover,
+.sample .pager button.on {
+  background: #eee;
+  color: #181818;
+}
+.sample .paper,
+.sample .plot,
+.sample .slide {
+  background: #fafafa;
+  color: #171717;
+  padding: 2.5em;
+  font-family: Georgia, serif;
+  line-height: 1.55;
+  min-height: 100%;
+}
+.sample .paper mark {
+  background: #dedede;
+}
+.sample .paper h4 {
+  margin: 1em 0 0.45em;
+}
+.sample .paper small {
+  font: 0.8em sans-serif;
+  letter-spacing: 0.1em;
+}
+.sample .choice {
+  width: 100%;
+  padding: 1.1em 0.7em;
+  border-bottom: 1px solid #333;
+  border-radius: 0;
+}
+.sample .choice svg:last-child:not(:only-child) {
+  margin-left: auto;
+}
+.sample .stimulus {
+  text-align: center;
+  font-weight: 700;
+  background: #101010;
+  font-size: 3.8em;
+  line-height: 4;
+  margin: 0.35em auto;
+  animation: panel 0.4s;
+}
+.sample .inset > .wb-line {
+  margin: 1em 0;
+  background: #222;
+}
+.sample table {
+  border-collapse: collapse;
+  font-size: 0.95em;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+.sample th,
+.sample td {
+  border-bottom: 1px solid #333;
+  text-align: left;
+  padding: 1em 0.6em;
+}
+.sample tr:hover {
+  background: #292929;
+}
+.sample .plot,
+.sample .slide {
+  min-height: 0;
+  margin-top: 22%;
+  font-family: inherit;
+}
+.sample .plot button {
+  color: #555;
+  font-size: 0.85em;
+  padding-left: 0;
+}
+.sample .bars {
+  display: flex;
+  height: 15em;
+  justify-content: space-around;
+  align-items: flex-end;
+  border-bottom: 1px solid #bbb;
+  margin-bottom: 2em;
+}
+.sample .bars div {
+  background: #434343;
+  width: 30%;
+  position: relative;
+  text-align: center;
+  animation: grow 0.85s ease-out;
+  transform-origin: bottom;
+}
+.sample .bars div + div {
+  background: #999;
+}
+.sample .bars b,
+.sample .bars span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  bottom: 100%;
+}
+.sample .bars span {
+  bottom: auto;
+  top: 105%;
+}
+@keyframes grow {
+  from {
+    transform: scaleY(0.02);
+  }
+}
+.sample .deck {
+  grid-template-columns: 35% 65%;
+}
+.sample .slide {
+  aspect-ratio: 16/9;
+  padding-top: 15%;
+  border-top: 0.55em solid #888;
+}
+.sample .pager {
+  display: flex;
+  gap: 1em;
+  margin-top: 1em;
+}
+.sample pre {
+  white-space: pre-wrap;
+  color: #ddd;
+  background: #101010;
+  padding: 1.5em;
+  line-height: 1.8;
+  min-height: 50%;
+  font-size: 0.94em;
+}
+.sample pre.output {
+  min-height: 30%;
+  color: #ccc;
+}
+.window,
+.large,
+.mini {
+  container-type: inline-size;
+}
+.grid .mini {
+  display: block;
+  aspect-ratio: 1220/790;
+  overflow: hidden;
+  border-radius: 9px;
+  border: 1px solid #444;
+  transition: transform 0.25s;
+}
+.grid .mini .wb {
+  pointer-events: none;
+}
+.grid .card:hover .mini {
+  transform: translateY(-5px);
+}
+.grid .card {
+  display: block;
+  text-align: left;
+  cursor: zoom-in;
+}
+.grid .card:focus-visible {
+  outline: 2px solid white;
+}
+@media (min-width: 801px) {
+  .stage {
+    transform: translate3d(calc(var(--side, 1) * var(--p) * 18vw), 0, 0);
+    will-change: transform;
+  }
+  .chapter:nth-child(even) {
+    justify-content: flex-end;
+    padding: 0 7vw 0 0;
+  }
+  .chapter > div {
+    opacity: var(--fade, 1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sample * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.sample .paper,
+.sample pre {
+  overflow-wrap: anywhere;
+}
+.sample .paper mark {
+  animation: underline 1s ease-out both;
+}
+@keyframes underline {
+  from {
+    background-color: transparent;
+  }
+}
+.sample .output {
+  animation: terminal-print 1.2s steps(24) both;
+}
+@keyframes terminal-print {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+.paused .sample .page,
+.paused .sample .bars div,
+.paused .sample .output,
+.paused .sample .stimulus {
+  animation: none;
+}
+.expand-mobile {
+  display: none;
+}
+@media (max-width: 800px) {
+  .expand-mobile {
+    display: flex;
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    background: #000a;
+    border: 1px solid #ffffff22;
+    border-radius: 10px;
+    padding: 9px;
+  }
+  .window .actions-in button:last-child {
+    display: none;
+  }
+  .large {
+    min-width: 840px;
+  }
+}
+#features {
+  overflow-anchor: none;
+}
+
+}
